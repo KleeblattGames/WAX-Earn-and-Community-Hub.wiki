@@ -10,14 +10,14 @@ Welcome to the WAX-Earn-and-Community-Hub wiki!
 
 `https://notik.me/api-v1/postback-documentation`
 
-**Lootably Login**
+`**Lootably Login**`
 
-User: Frederik.peter@kleeblatt.games
-Password: max1234567
+`User: Frederik.peter@kleeblatt.games`
+`Password: max1234567`
 
-https://dashboard.lootably.com/placements
+`https://dashboard.lootably.com/placements`
 
-https://dashboard.lootably.com/placements/clhedldtu0oas01t6ew0h65r0/loottv
+`https://dashboard.lootably.com/placements/clhedldtu0oas01t6ew0h65r0/loottv`
 
 
 
