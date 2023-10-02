@@ -1,14 +1,14 @@
 Welcome to the WAX-Earn-and-Community-Hub wiki!
 
-**Notik Login:**
-https://notik.me/
+`**Notik Login:**`
+`https://notik.me/`
 
-User:Frederik.peter88@gmail.com
-Password: max1234567
+`User:Frederik.peter88@gmail.com`
+`Password: max1234567`
 
-https://notik.me/api-v1/iframe-documentation
+`https://notik.me/api-v1/iframe-documentation`
 
-https://notik.me/api-v1/postback-documentation
+`https://notik.me/api-v1/postback-documentation`
 
 **Lootably Login**
 
